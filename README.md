@@ -39,6 +39,8 @@
   <img src="https://img.shields.io/badge/Node.js-black?style=for-the-badge&logo=node.js"/>
 </p>
 
+--- 
+
 ### 🗄️ Databases & Backend
 <p>
   <img src="https://img.shields.io/badge/MongoDB-black?style=for-the-badge&logo=mongodb"/>
